@@ -1,0 +1,9 @@
+distance,distance_order,strava_says,checked_pb,pace_per_km,date_set,period,verdict,note
+400 m,1,1:06,1:33,3:52,2026-10-27,After the trip,GPS error corrected,"Strava's 1:06 came from a GPS jump on a different run. My real best, 1:33, is from an interval session ('400 metre repeats')."
+1/2 mile,2,3:02,3:23,4:12,2026-02-24,Before the trip,GPS error corrected,"Strava's 3:02 came from a GPS jump on a different run. My real best, 3:23, is from my 10 km on 24 Feb 2026."
+1 km,3,3:58,4:15,4:15,2026-02-24,Before the trip,GPS error corrected,"Strava's 3:58 came from a different run (14 Jan 2025) whose GPS spiked to 9.6 m/s. My real best, 4:15, is from my 10 km on 24 Feb 2026."
+1 mile,4,4:58,7:00,4:21,2026-02-24,Before the trip,GPS error corrected,"Strava's 4:58 came from a 1.8 km run on 15 Dec 2024 whose GPS recorded 137 km/h. My real best, 7:00, is from my 10 km on 24 Feb 2026."
+2 miles,5,14:29,14:29,4:30,2026-02-24,Before the trip,Official,"Strava's best effort, from my 10 km on 24 Feb 2026 (my script: 14:28)."
+5 km,6,23:02,23:02,4:36,2026-02-24,Before the trip,Official,"Strava's best effort, from my 10 km on 24 Feb 2026 (my script: 23:01)."
+10 km,7,48:55,48:55,4:54,2026-02-24,Before the trip,Official,"Strava's best effort, 24 Feb 2026 (my script: 49:06)."
+15 km,8,1:21:46,1:21:46,5:27,2026-02-09,Before the trip,Official,"Strava's best effort, from my 15 km on 9 Feb 2026 (my script: 1:21:42)."

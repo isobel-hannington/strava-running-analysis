@@ -1,0 +1,5 @@
+effort,date,official_time,source
+2 miles,2026-02-24,14:29,"Strava app best effort (my script measured 14:28)"
+15 km,2026-02-09,1:21:46,"Strava app best effort (my script measured 1:21:42)"
+5 km,2026-02-24,23:02,"Strava app best effort (my script measured 23:01)"
+10 km,2026-02-24,48:55,"Strava app best effort (my script measured 49:06 from the raw watch file; Strava's own distance processing differs slightly)"
